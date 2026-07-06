@@ -9,7 +9,7 @@
         "xml2js": "^0.6.2",
       },
       "devDependencies": {
-        "@electric-sql/pglite": "^0.4.5",
+        "@electric-sql/pglite": "^0.5.4",
         "@electric-sql/pglite-socket": "^0.1.5",
         "@types/bun": "latest",
         "@types/xml2js": "^0.4.14",
@@ -20,7 +20,7 @@
     },
   },
   "packages": {
-    "@electric-sql/pglite": ["@electric-sql/pglite@0.4.5", "", {}, "sha512-aGG2zGEyZzGWKy8P+9ZoNUV0jxt1+hgbeTf+bVAYyxVZZLXg3/9aFlfLxb08AYZVAfAkQlQIysmWjhc5hwDG8g=="],
+    "@electric-sql/pglite": ["@electric-sql/pglite@0.5.4", "", {}, "sha512-yYZUyyXrHU7tPlCjwZQJ6hIG9DscdCCn7Uk0mYKwC1FeHX286AbcmFveMiRBEak8e9iPupjsoVImN3yJZVed2g=="],
 
     "@electric-sql/pglite-socket": ["@electric-sql/pglite-socket@0.1.5", "", { "peerDependencies": { "@electric-sql/pglite": "0.4.5" }, "bin": { "pglite-server": "dist/scripts/server.js" } }, "sha512-/RAye+3EPKfO9nY4tljzxXmkT7yIpFDm0L3F+c28b+Z6uxPOjy/Zz/QEHYHXcrfuUC88/a9S72EO0+3E0j97wQ=="],
 
